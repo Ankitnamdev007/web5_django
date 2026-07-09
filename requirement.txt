@@ -1,0 +1,215 @@
+    pip install virtualenv
+    ------------------------------   
+
+    env/Scripts/activate
+    -------------------
+    pip install Django
+    -------------------
+    django-admin startproject my_site .
+    --------------------------------------
+    python manage.py runserver
+    ---------------------------------
+    python manage.py startapp my_app
+    --------------------------------
+    add all the folder and file name in project 
+    ----------------------------------
+    python manage.py makemigrations
+    -------------------------------
+    python manage.py migrate
+    ------------------------
+    Creating super user for Admin pannel 
+    -------------------------------------
+    python manage.py createsuperuser
+    ---------------------------
+
+
+    =============================================
+
+
+    notes_project/
+    │
+    ├── manage.py
+    ├── requirements.txt
+    ├── db.sqlite3
+    │
+    ├── notes_project/                  # Project Configuration
+    │   ├── __init__.py
+    │   ├── settings.py                 # Project Settings
+    │   ├── urls.py                     # Main URL Routing
+    │   ├── asgi.py                     # ASGI Configuration
+    │   └── wsgi.py                     # WSGI Configuration
+    │
+    ├── webmini/                          # Django App
+    │   ├── __init__.py
+    │   ├── admin.py                    # Admin Configuration
+    │   ├── apps.py                     # App Configuration
+    │   ├── models.py                   # Database Models
+    │   ├── views.py                    # Business Logic
+    │   ├── urls.py                     # App URL Routing
+    │   ├── tests.py                    # Test Cases
+    │   ├── forms.py                    # Django Forms (Optional)
+    │   │
+    │   ├── migrations/                 # Database Migrations
+    │   │   ├── __init__.py
+    │   │   └── 0001_initial.py
+    │   │
+    │   ├── templates/                  # HTML Templates
+    │   │   └── webmini/
+    │   │       ├── base.html
+    │   │       ├── home.html
+    │   │       ├── add_note.html
+    │   │       ├── update_note.html
+    │   │       └── delete_note.html
+    │   │
+    │   └── static/                     # Static Files
+    │       └── webmini/
+    │           ├── css/
+    │           │   └── style.css
+    │           ├── js/
+    │           │   └── script.js
+    │           └── images/
+    │              └── logo.png
+    │
+    ├── media/                          # User Uploaded Files
+    │   └── note_images/
+    │
+    └── README.md
+
+
+    ========================================
+
+    Browser
+    │
+    ▼
+    notes_project/urls.py
+    │
+    ▼
+    webmini/urls.py
+    │
+    ▼
+    views.py
+    │
+    ├── models.py  ─────► Database (SQLite/MySQL/PostgreSQL)
+    │
+    ▼
+    templates/
+    │
+    ▼
+    HTML Response
+    │
+    ▼
+    Browser
+            ▲
+            │
+    static/
+    ├── css/
+    ├── js/
+    └── images/   
+    -------------------
+    env/Scripts/activate
+    -------------------
+    pip install Django
+    -------------------
+    django-admin startproject my_site .
+    --------------------------------------
+    python manage.py runserver
+    ---------------------------------
+    python manage.py startapp my_app
+    --------------------------------
+    add all the folder and file name in project 
+    ----------------------------------
+    python manage.py makemigrations
+    -------------------------------
+    python manage.py migrate
+    ------------------------
+    Creating super user for Admin pannel 
+    -------------------------------------
+    python manage.py createsuperuser
+    ----------------------------
+
+
+
+
+
+    =============================================
+
+
+    notes_project/
+    │
+    ├── manage.py
+    ├── requirements.txt
+    ├── db.sqlite3
+    │
+    ├── notes_project/                  # Project Configuration
+    │   ├── __init__.py
+    │   ├── settings.py                 # Project Settings
+    │   ├── urls.py                     # Main URL Routing
+    │   ├── asgi.py                     # ASGI Configuration
+    │   └── wsgi.py                     # WSGI Configuration
+    │
+    ├── webmini/                          # Django App
+    │   ├── __init__.py
+    │   ├── admin.py                    # Admin Configuration
+    │   ├── apps.py                     # App Configuration
+    │   ├── models.py                   # Database Models
+    │   ├── views.py                    # Business Logic
+    │   ├── urls.py                     # App URL Routing
+    │   ├── tests.py                    # Test Cases
+    │   ├── forms.py                    # Django Forms (Optional)
+    │   │
+    │   ├── migrations/                 # Database Migrations
+    │   │   ├── __init__.py
+    │   │   └── 0001_initial.py
+    │   │
+    │   ├── templates/                  # HTML Templates
+    │   │   └── webmini/
+    │   │       ├── base.html
+    │   │       ├── home.html
+    │   │       ├── add_note.html
+    │   │       ├── update_note.html
+    │   │       └── delete_note.html
+    │   │
+    │   └── static/                     # Static Files
+    │       └── webmini/
+    │           ├── css/
+    │           │   └── style.css
+    │           ├── js/
+    │           │   └── script.js
+    │           └── images/
+    │              └── logo.png
+    │
+    ├── media/                          # User Uploaded Files
+    │   └── note_images/
+    │
+    └── README.md
+
+
+    ========================================
+
+    Browser
+    │
+    ▼
+    notes_project/urls.py
+    │
+    ▼
+    webmini/urls.py
+    │
+    ▼
+    views.py
+    │
+    ├── models.py  ─────► Database (SQLite/MySQL/PostgreSQL)
+    │
+    ▼
+    templates/
+    │
+    ▼
+    HTML Response
+    │
+    ▼
+    Browser
+            ▲
+            │
+    static/
+    ├── css/
+    ├── js/
+    └── images/
